@@ -9,11 +9,11 @@ export const TREATMENT_CATEGORIES = [
         name: 'Spa Reguler',
         badge: 'Favorit Relaksasi',
         duration: 'Sekitar 120 Menit',
-        summary: 'Kombinasi pijat relaksasi tubuh tradisional dipadukan dengan lulur scrub alami dan masker badan bernutrisi.',
+        summary: 'Kombinasi pijat relaksasi tubuh dengan minyak aromaterapi hangat, dipadukan lulur scrub alami dan masker badan untuk kesegaran kulit.',
         steps: [
           'Foot bath garam aromaterapi & pijat refleksi kaki ringan',
-          'Pijat relaksasi tubuh tradisional (minyak zaitun esensial aromatik)',
-          'Lulur scrub tradisional beras rempah / bengkoang meluruhkan sel kulit mati',
+          'Pijat relaksasi tubuh (minyak zaitun esensial aromatik)',
+          'Lulur scrub beras rempah / bengkoang meluruhkan sel kulit mati',
           'Masker tubuh bernutrisi untuk menjaga kelembapan kulit',
           'Penyeka handuk hangat dan aplikasi body lotion pelembap'
         ]
@@ -23,12 +23,12 @@ export const TREATMENT_CATEGORIES = [
         name: 'Spa Eksklusif',
         badge: 'Perawatan Premium',
         duration: 'Sekitar 150 Menit',
-        summary: 'Perawatan menyeluruh dengan totok aura wajah, pijat relaksasi mendalam, lulur boreh rempah, dan masker susu kolagen.',
+        summary: 'Perawatan menyeluruh dengan totok aura wajah, pijat relaksasi mendalam, lulur boreh rempah, dan masker rempah.',
         steps: [
           'Herbal floral foot bath dengan kelopak mawar dan aromaterapi murni',
           'Pijat relaksasi tubuh mendalam (deep relaxing massage)',
           'Body scrub lulur boreh rempah hangat / cokelat mewah',
-          'Masker tubuh pencerah susu & kolagen murni',
+          'Masker tubuh rempah alami bernutrisi',
           'Totok aura wajah untuk meredakan ketegangan otot dan melancarkan sirkulasi',
           'Pembersihan handuk hangat higienis & aplikasi body serum'
         ]

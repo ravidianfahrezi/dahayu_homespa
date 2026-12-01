@@ -47,18 +47,16 @@ export default function HowToBook() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
           {steps.map((step, idx) => (
             <ScrollReveal key={idx} delay={idx * 100}>
-              <div className="bg-nude-card rounded-2xl p-6 sm:p-7 border border-nude-border/80 shadow-2xs relative flex flex-col justify-between h-full">
-                <div>
-                  <span className="font-sans text-3xl font-bold tracking-tight text-caramel/70 block mb-4">
-                    {step.stepNumber}
-                  </span>
-                  <h3 className="font-sans text-base sm:text-lg font-bold text-moka mb-2">
-                    {step.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-moka-soft leading-relaxed">
-                    {step.desc}
-                  </p>
-                </div>
+              <div className="bg-nude-card rounded-2xl p-6 sm:p-7 border border-nude-border/80 shadow-2xs relative flex flex-col h-full">
+                <span className="font-sans text-3xl font-bold tracking-tight text-caramel/70 block text-center mb-4">
+                  {step.stepNumber}
+                </span>
+                <h3 className="font-sans text-base sm:text-lg font-bold text-moka text-center min-h-[3.25rem] flex items-center justify-center mb-3 leading-snug">
+                  {step.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify">
+                  {step.desc}
+                </p>
               </div>
             </ScrollReveal>
           ))}

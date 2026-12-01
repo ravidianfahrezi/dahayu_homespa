@@ -23,7 +23,7 @@ export default function Hero() {
             </h1>
 
             {/* Sub-judul Hangat & Mengalir Menenangkan */}
-            <p className="text-base sm:text-lg text-moka-soft leading-relaxed mb-8 sm:mb-10 max-w-xl mx-auto lg:mx-0">
+            <p className="text-base sm:text-lg text-moka-soft leading-relaxed text-justify mb-8 sm:mb-10 max-w-xl mx-auto lg:mx-0">
               Nikmati perawatan tubuh dan pijat relaksasi tanpa repot keluar rumah. Terapis wanita profesional kami hadir membawa matras bersih dan kehangatan aromaterapi langsung ke ruang pribadi Anda.
             </p>
 
@@ -112,21 +112,6 @@ export default function Hero() {
 
                 {/* Gradasi Lembut Latar Belakang Foto */}
                 <div className="absolute inset-0 bg-gradient-to-t from-moka/40 via-transparent to-transparent pointer-events-none" />
-
-                {/* Kartu Mengambang Aksen Higienitas: Ringkas & Tidak Mengaburkan Foto */}
-                <div className="absolute bottom-3.5 left-3.5 right-3.5 sm:bottom-4 sm:left-4 sm:right-4 z-10 p-3 sm:p-3.5 rounded-2xl bg-linen/95 backdrop-blur-md border border-nude-border/90 shadow-md">
-                  <div className="flex items-center gap-2.5 sm:gap-3">
-                    <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-caramel-light border border-caramel/30 flex items-center justify-center shrink-0">
-                      <svg className="w-4 h-4 text-caramel" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                      </svg>
-                    </div>
-                    <div>
-                      <p className="text-xs sm:text-sm font-bold text-moka">Standar Higienitas Terjaga</p>
-                      <p className="text-[10px] sm:text-[11px] text-moka-soft leading-tight mt-0.5">Linen baru steril di setiap sesi perawatan</p>
-                    </div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>

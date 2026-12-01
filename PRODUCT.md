@@ -34,7 +34,7 @@ Layanan spa dan relaksasi tubuh panggilan ke rumah khusus wanita pertama di Bang
 
 - Khusus wanita: Seluruh terapis dan pelanggan adalah wanita demi menjaga kenyamanan dan privasi penuh.
 - Cakupan wilayah: Kabupaten Bangkalan dan wilayah sekitarnya.
-- Jam operasional: Setiap hari (Senin sampai Minggu), pukul 09.00 sampai 17.00 WIB.
+- Jam operasional: Setiap hari (Senin sampai Minggu), pukul 09.00 sampai 21.00 WIB.
 - Tanpa harga nominal di katalog: Halaman tidak menampilkan nominal rupiah untuk mendorong komunikasi langsung via WhatsApp Admin.
 - Diksi khusus: Dilarang menggunakan istilah "Menu", selalu gunakan istilah "Treatment" atau "Perawatan".
 - Tanpa klaim palsu: Tidak mencantumkan ulasan palsu, angka metrik buatan, atau klaim medis tanpa dasar.

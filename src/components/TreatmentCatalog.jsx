@@ -24,17 +24,9 @@ const CATEGORY_IMAGES = {
 
 export default function TreatmentCatalog() {
   const [activeTab, setActiveTab] = useState(TREATMENT_CATEGORIES[0].id)
-  const [expandedCards, setExpandedCards] = useState({})
 
   const activeCategory = TREATMENT_CATEGORIES.find((cat) => cat.id === activeTab) || TREATMENT_CATEGORIES[0]
   const currentImage = CATEGORY_IMAGES[activeTab] || CATEGORY_IMAGES['paket-spa']
-
-  const toggleExpand = (id) => {
-    setExpandedCards((prev) => ({
-      ...prev,
-      [id]: !prev[id]
-    }))
-  }
 
   // Tata letak grid simetris:
   // - 5 item (pregnancy-care): 3 kartu di baris pertama, 2 kartu di tengah baris kedua (grid 6 kolom desktop), tidak ada ruang kosong ganjil di kanan
@@ -133,7 +125,7 @@ export default function TreatmentCatalog() {
                   <h3 className="font-serif text-xl sm:text-2xl font-bold text-moka mb-1.5 sm:mb-2">
                     {activeCategory.label}
                   </h3>
-                  <p className="text-xs sm:text-sm text-moka-soft leading-relaxed max-w-3xl">
+                  <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify max-w-3xl">
                     {activeCategory.description}
                   </p>
                 </div>
@@ -142,10 +134,9 @@ export default function TreatmentCatalog() {
           </div>
         </ScrollReveal>
 
-        {/* Daftar Kartu Perawatan: Tinggi kartu sejajar dan rincian langkah ekspansi teratur tanpa celah kosong */}
+        {/* Daftar Kartu Perawatan: Tinggi kartu sejajar tanpa celah kosong */}
         <div className={gridLayoutClass}>
           {activeCategory.treatments.map((treatment, index) => {
-            const isExpanded = !!expandedCards[treatment.id]
             const spanClass = getItemSpanClass(index, count)
 
             return (
@@ -156,70 +147,15 @@ export default function TreatmentCatalog() {
               >
                 <article className="bg-nude-card rounded-3xl border border-nude-border/90 p-6 sm:p-7 flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow h-full">
                   <div>
-                    {/* Badge & Durasi */}
-                    <div className="flex items-center justify-between gap-2 mb-3">
-                      <span className="inline-block px-3 py-1 rounded-full text-[11px] font-semibold bg-caramel-light text-caramel">
-                        {treatment.badge}
-                      </span>
-                      <span className="text-xs font-medium text-moka-light">
-                        {treatment.duration}
-                      </span>
-                    </div>
-
                     {/* Nama Paket Perawatan: Tipografi Sans-Serif Modern & Proporsional */}
                     <h4 className="font-sans text-lg sm:text-xl font-bold text-moka mb-3 min-h-[3.25rem] flex items-center leading-snug">
                       {treatment.name}
                     </h4>
 
-                    {/* Area Konten: Ringkasan atau Rincian Langkah dengan scroll halus jika panjang */}
-                    <div className="min-h-[5.5rem] mb-4">
-                      {!isExpanded ? (
-                        <p className="text-xs sm:text-sm text-moka-soft leading-relaxed">
-                          {treatment.summary}
-                        </p>
-                      ) : (
-                        <div className="space-y-2 max-h-48 overflow-y-auto pr-1">
-                          <p className="text-[11px] uppercase font-bold tracking-wider text-caramel mb-1">
-                            Tahapan Perawatan:
-                          </p>
-                          <ul className="space-y-1.5">
-                            {treatment.steps.map((step, sIdx) => (
-                              <li key={sIdx} className="flex items-start gap-2 text-xs text-moka-soft leading-relaxed">
-                                <span className="w-4 h-4 rounded-full bg-linen-warm border border-nude-border flex items-center justify-center shrink-0 mt-0.5 text-caramel">
-                                  <svg className="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7" />
-                                  </svg>
-                                </span>
-                                <span>{step}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-                      )}
-                    </div>
-
-                    {/* Tombol Toggle Rincian Langkah */}
-                    <div className="border-t border-nude-border/70 pt-3 mb-4">
-                      <button
-                        type="button"
-                        onClick={() => toggleExpand(treatment.id)}
-                        className="w-full flex items-center justify-between py-1.5 text-xs font-semibold text-moka hover:text-caramel transition-colors cursor-pointer focus:outline-hidden focus-visible:ring-1 focus-visible:ring-caramel rounded-sm"
-                        aria-expanded={isExpanded}
-                      >
-                        <span>{isExpanded ? 'Kembali ke Ringkasan' : 'Lihat Rincian Langkah'}</span>
-                        <svg
-                          className={`w-4 h-4 text-caramel transition-transform duration-200 ${
-                            isExpanded ? 'rotate-180' : ''
-                          }`}
-                          fill="none"
-                          stroke="currentColor"
-                          viewBox="0 0 24 24"
-                          aria-hidden="true"
-                        >
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7" />
-                        </svg>
-                      </button>
-                    </div>
+                    {/* Ringkasan Perawatan */}
+                    <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify mb-6">
+                      {treatment.summary}
+                    </p>
                   </div>
 
                   {/* Tombol Aksi Sekunder Khusus Perawatan: Tanya via WhatsApp */}

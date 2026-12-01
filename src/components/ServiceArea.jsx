@@ -19,13 +19,13 @@ export default function ServiceArea() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
               {/* Kolom Kiri: Informasi Layanan */}
               <div>
-                <span className="inline-block px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase bg-caramel-light text-caramel mb-3.5">
+                <p className="text-xs uppercase tracking-widest text-caramel font-semibold mb-2">
                   Jangkauan Layanan
-                </span>
+                </p>
                 <h2 className="font-serif text-2xl sm:text-3xl font-bold text-moka mb-4">
                   Area Layanan & Jam Operasional
                 </h2>
-                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed mb-6">
+                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify mb-6">
                   Dahayu Home Spa siap melayani panggilan ke rumah, perumahan, indekos wanita, maupun penginapan di wilayah Bangkalan dan sekitarnya. Terapis kami hadir tepat waktu dengan perlengkapan lengkap.
                 </p>
 
@@ -42,7 +42,7 @@ export default function ServiceArea() {
                         Jam Operasional
                       </p>
                       <p className="text-sm text-moka font-medium">
-                        Setiap Hari: 09.00 sampai 17.00 WIB
+                        Setiap Hari: 09.00 sampai 21.00 WIB
                       </p>
                     </div>
                   </div>
@@ -59,7 +59,7 @@ export default function ServiceArea() {
                         Waktu Pemesanan
                       </p>
                       <p className="text-sm text-moka font-medium">
-                        Disarankan reservasi H-1 atau minimal 3 jam sebelumnya
+                        Reservasi dilakukan minimal H-1 sebelumnya
                       </p>
                     </div>
                   </div>

@@ -23,7 +23,7 @@ export default function FAQ() {
     {
       id: 'faq-4',
       question: 'Berapa lama sebelumnya saya sebaiknya melakukan reservasi jadwal?',
-      answer: 'Kami menyarankan pemesanan dilakukan H-1 atau minimal 3 jam sebelumnya. Hal ini memastikan ketersediaan waktu terapis wanita kami serta memberikan waktu perjalanan yang aman menuju alamat rumah Anda di Bangkalan.'
+      answer: 'Pemesanan dilakukan minimal H-1 sebelumnya. Hal ini memastikan ketersediaan waktu terapis wanita kami serta memberikan waktu perjalanan yang aman menuju alamat rumah Anda di Bangkalan.'
     }
   ]
 
@@ -90,7 +90,7 @@ export default function FAQ() {
                         : 'max-h-0 opacity-0 pointer-events-none'
                     }`}
                   >
-                    <div className="px-5 pb-5 sm:px-6 sm:pb-6 text-xs sm:text-sm text-moka-soft leading-relaxed border-t border-nude-border/40 pt-4">
+                    <div className="px-5 pb-5 sm:px-6 sm:pb-6 text-xs sm:text-sm text-moka-soft leading-relaxed text-justify border-t border-nude-border/40 pt-4">
                       {faq.answer}
                     </div>
                   </div>

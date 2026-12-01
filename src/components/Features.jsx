@@ -62,18 +62,16 @@ export default function Features() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {features.map((feat, index) => (
             <ScrollReveal key={index} delay={index * 100}>
-              <div className="bg-nude-card rounded-2xl p-6 sm:p-7 border border-nude-border/80 shadow-2xs hover:shadow-xs transition-shadow flex flex-col justify-between h-full">
-                <div>
-                  <div className="w-12 h-12 rounded-xl bg-linen-warm border border-nude-border flex items-center justify-center mb-5">
-                    {feat.icon}
-                  </div>
-                  <h3 className="font-sans text-base sm:text-lg font-bold text-moka mb-2.5">
-                    {feat.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-moka-soft leading-relaxed">
-                    {feat.desc}
-                  </p>
+              <div className="bg-nude-card rounded-2xl p-6 sm:p-7 border border-nude-border/80 shadow-2xs hover:shadow-xs transition-shadow flex flex-col h-full">
+                <div className="w-12 h-12 rounded-xl bg-linen-warm border border-nude-border flex items-center justify-center mx-auto mb-5 shrink-0">
+                  {feat.icon}
                 </div>
+                <h3 className="font-sans text-base sm:text-lg font-bold text-moka text-center min-h-[3.25rem] flex items-center justify-center mb-3 leading-snug">
+                  {feat.title}
+                </h3>
+                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify">
+                  {feat.desc}
+                </p>
               </div>
             </ScrollReveal>
           ))}
@@ -95,13 +93,13 @@ export default function Features() {
                 />
               </div>
               <div className="grow">
-                <span className="text-[10px] uppercase font-bold tracking-wider text-caramel bg-caramel-light px-2.5 py-1 rounded-full">
+                <p className="text-[11px] uppercase font-semibold tracking-wider text-caramel mb-1">
                   Jaminan Kebersihan
-                </span>
-                <h4 className="font-sans text-base sm:text-lg font-bold text-moka mt-2 mb-1.5">
+                </p>
+                <h4 className="font-sans text-base sm:text-lg font-bold text-moka mb-1.5">
                   Kain & Handuk Baru Setiap Kunjungan
                 </h4>
-                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed">
+                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify">
                   Terapis hadir dengan matras spa terlipat bersih serta set linen yang baru dibuka di depan Anda.
                 </p>
               </div>
@@ -122,13 +120,13 @@ export default function Features() {
                 />
               </div>
               <div className="grow">
-                <span className="text-[10px] uppercase font-bold tracking-wider text-caramel bg-caramel-light px-2.5 py-1 rounded-full">
+                <p className="text-[11px] uppercase font-semibold tracking-wider text-caramel mb-1">
                   Bahan Berkualitas
-                </span>
-                <h4 className="font-sans text-base sm:text-lg font-bold text-moka mt-2 mb-1.5">
+                </p>
+                <h4 className="font-sans text-base sm:text-lg font-bold text-moka mb-1.5">
                   Rempah & Aromaterapi Menenangkan
                 </h4>
-                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed">
+                <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify">
                   Kandungan alami pilihan yang melembapkan kulit, melancarkan peredaran darah, dan meredakan rasa lelah.
                 </p>
               </div>

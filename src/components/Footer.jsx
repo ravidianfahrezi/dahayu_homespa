@@ -10,9 +10,9 @@ export default function Footer() {
         {/* Kotak Undangan Akhir (Closing CTA Box): Headline Utama Tetap Serif Elegan */}
         <ScrollReveal>
           <div className="max-w-3xl mx-auto text-center bg-nude-card rounded-3xl p-8 sm:p-12 border border-nude-border shadow-xs mb-16">
-            <span className="inline-block px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase bg-caramel-light text-caramel mb-4">
+            <p className="text-xs uppercase tracking-widest text-caramel font-semibold mb-2">
               Waktunya Memanjakan Diri
-            </span>
+            </p>
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-moka mb-4">
               Siap Merasakan Relaksasi Istimewa di Rumah Hari Ini?
             </h2>
@@ -45,7 +45,7 @@ export default function Footer() {
               <h3 className="font-sans text-lg font-bold text-moka mb-3">
                 Dahayu Home Spa
               </h3>
-              <p className="text-xs sm:text-sm text-moka-soft leading-relaxed max-w-sm mx-auto md:mx-0">
+              <p className="text-xs sm:text-sm text-moka-soft leading-relaxed text-justify max-w-sm mx-auto md:mx-0">
                 Layanan spa, pijat relaksasi tubuh, facial alami, pregnancy care, dan ratus tradisional panggilan ke rumah khusus wanita di Bangkalan dan sekitarnya.
               </p>
             </div>
@@ -56,7 +56,7 @@ export default function Footer() {
                 Jadwal & Layanan
               </h4>
               <ul className="text-xs sm:text-sm text-moka-soft space-y-2">
-                <li>Setiap Hari: 09.00 sampai 17.00 WIB</li>
+                <li>Setiap Hari: 09.00 sampai 21.00 WIB</li>
                 <li>Wilayah: Bangkalan & Sekitarnya</li>
                 <li>Terapis: Khusus Wanita Berpengalaman</li>
               </ul>
